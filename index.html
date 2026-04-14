@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Withdrawal Validation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form>
+            <h1>Bank Withdrawal</h1>
+
+            <div class="form-group">
+                <label for="balance">Account Balance ($)</label>
+                <input id="balance" type="number" placeholder="Enter balance">
+            </div>
+
+            <div class="form-group">
+                <label for="withdrawAmount">Withdraw Amount ($)</label>
+                <input id="withdrawAmount" type="number" placeholder="Enter amount">
+            </div>
+
+            <button type="button" onclick="validateWithdrawal()">Validate</button>
+
+            <p id="result">Status: </p>
+        </form>
+    </div>
+
+    <script src="js/logic.js"></script>
+</body>
+</html>
